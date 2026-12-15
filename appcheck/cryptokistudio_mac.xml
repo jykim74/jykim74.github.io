@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+	<channel>
+		<title>CryptokiStudio updates</title>
+		<description>Feed for CryptokiStudio updates</description>
+		<language>en</language>
+		<item>
+			<title>Version 1.0.0</title>
+			<sparkle:releaseNotesLink>https://jykim74.github.io/jklab/cryptokistudio/release</sparkle:releaseNotesLink>
+			<enclosure url="https://jykim74.github.io/dmg/CryptokiStudioV100.dmg" sparkle:version="1.0.0" 
+			sparkle:edSignature="JXsXpESRWFAwGT0+j6FJQqm3+yEzccf81No3CBN5fAibtM/JSrAgyS5VfMhv77qltE4YUC4/VB+yMlZRwNmKCQ==" length="17483149"
+			type="application/octet-stream"/>
+		</item>
+	</channel>
+</rss>

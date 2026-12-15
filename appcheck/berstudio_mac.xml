@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+	<channel>
+		<title>BERStudio updates</title>
+		<description>Feed for BERStudio updates</description>
+		<language>en</language>
+		<item>
+			<title>Version 1.0.0</title>
+			<sparkle:releaseNotesLink>https://jykim74.github.io/jklab/berstudio/release</sparkle:releaseNotesLink>
+			<enclosure url="https://jykim74.github.io/dmg/BERStudioV100.dmg" sparkle:version="1.0.0"
+			sparkle:edSignature="D80UmXsn90KMcDDPQjiwuYv2uIvT9rbI7VuzD7egVA7tNJxQwNhYRMuvSdCCGEfVYGvpnJ8FUWQNjsu2mC57AA==" length="34362569"
+			type="application/octet-stream"/>
+		</item>
+	</channel>
+</rss>
