@@ -7,7 +7,7 @@
 		<item>
 			<title>Version 1.0.0</title>
 			<sparkle:releaseNotesLink>https://jykim74.github.io/jklab/berstudio/release</sparkle:releaseNotesLink>
-			<enclosure url="https://jykim74.github.io/msi/BERStudio-enV100.msi" sparkle:version="1.0.0" length="0" type="application/octet-stream"/>
+			<enclosure url="https://jykim74.mycafe24.com/ber_studio_down.html" sparkle:version="1.0.0" length="0" type="application/octet-stream"/>
 		</item>
 	</channel>
 </rss>
