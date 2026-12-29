@@ -5,9 +5,9 @@
 		<description>Feed for CertStudio updates</description>
 		<language>en</language>
 		<item>
-			<title>Version 1.0.0</title>
+			<title>Version 0.9.9</title>
 			<sparkle:releaseNotesLink>https://jykim74.github.io/jklab/certstudio/release</sparkle:releaseNotesLink>
-			<enclosure url="https://jykim74.mycafe24.com/cert_studio_down.html?os=mac" sparkle:version="1.0.0"
+			<enclosure url="https://jykim74.mycafe24.com/cert_studio_down.html?os=mac" sparkle:version="0.9.9"
 			sparkle:edSignature="Uyji9bz6Qc5cx14bhyPMQOVEECTtkBD66ZuOeF8zPNt41VLaO0cCCcMRlGwlpuGvzDoNHaztERgc7iQx+6wADA==" length="18243332"
 			type="application/octet-stream"/>
 		</item>

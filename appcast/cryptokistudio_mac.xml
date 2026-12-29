@@ -5,9 +5,9 @@
 		<description>Feed for CryptokiStudio updates</description>
 		<language>en</language>
 		<item>
-			<title>Version 1.0.0</title>
+			<title>Version 0.9.9</title>
 			<sparkle:releaseNotesLink>https://jykim74.github.io/jklab/cryptokistudio/release</sparkle:releaseNotesLink>
-			<enclosure url="https://jykim74.mycafe24.com/cryptoki_studio_down.html?os=mac" sparkle:version="1.0.0" 
+			<enclosure url="https://jykim74.mycafe24.com/cryptoki_studio_down.html?os=mac" sparkle:version="0.9.9" 
 			sparkle:edSignature="JXsXpESRWFAwGT0+j6FJQqm3+yEzccf81No3CBN5fAibtM/JSrAgyS5VfMhv77qltE4YUC4/VB+yMlZRwNmKCQ==" length="17483149"
 			type="application/octet-stream"/>
 		</item>

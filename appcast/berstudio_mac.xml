@@ -5,9 +5,9 @@
 		<description>Feed for BERStudio updates</description>
 		<language>en</language>
 		<item>
-			<title>Version 1.0.0</title>
+			<title>Version 0.9.9</title>
 			<sparkle:releaseNotesLink>https://jykim74.github.io/jklab/berstudio/release</sparkle:releaseNotesLink>
-			<enclosure url="https://jykim74.mycafe24.com/ber_studio_down.html?os=mac" sparkle:version="1.0.0"
+			<enclosure url="https://jykim74.mycafe24.com/ber_studio_down.html?os=mac" sparkle:version="0.9.9"
 			sparkle:edSignature="D80UmXsn90KMcDDPQjiwuYv2uIvT9rbI7VuzD7egVA7tNJxQwNhYRMuvSdCCGEfVYGvpnJ8FUWQNjsu2mC57AA==" length="34362569"
 			type="application/octet-stream"/>
 		</item>
